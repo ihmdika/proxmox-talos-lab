@@ -1,0 +1,20 @@
+.env
+out/*
+!out/.keep
+isos/*.iso
+isos/*.img
+!isos/.keep
+
+# OpenTofu
+tofu/.terraform/
+tofu/.terraform.lock.hcl
+tofu/*.tfstate*
+tofu/.terraform.tfstate.lock.info
+tofu/proxmox.auto.tfvars
+tofu/terraform.tfvars
+
+# Editor/OS
+.DS_Store
+.idea/
+*.swp
+*.tmp
