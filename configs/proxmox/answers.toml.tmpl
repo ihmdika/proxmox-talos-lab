@@ -1,0 +1,19 @@
+[global]
+fqdn = "{{PVE_FQDN}}"
+root-password = "{{PVE_ROOT_PASSWORD}}"
+mailto = "{{PVE_MAILTO}}"
+country = "{{PVE_COUNTRY}}"
+timezone = "{{PVE_TIMEZONE}}"
+keyboard = "{{PVE_KEYBOARD}}"
+root-ssh-keys = ["{{PVE_ROOT_SSH_KEY}}"]
+
+[network]
+filter = { INTERFACE = "en*" }
+source = "{{PVE_NETWORK_SOURCE}}"
+cidr = "{{PVE_CIDR}}"
+gateway = "{{PVE_GATEWAY}}"
+dns = "{{PVE_DNS}}"
+
+[disk-setup]
+filter = { DEVNAME = "/dev/{{PVE_INSTALL_DISK}}" }
+filesystem = "{{PVE_FILESYSTEM}}"
